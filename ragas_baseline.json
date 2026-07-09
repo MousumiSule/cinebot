@@ -1,0 +1,7 @@
+{
+  "timestamp": "2026-06-26T14:11:33.135652",
+  "pipeline": "cinebot_v1_baseline",
+  "faithfulness": 0.4809,
+  "answer_relevancy": 0.8187,
+  "context_recall": 0.24
+}

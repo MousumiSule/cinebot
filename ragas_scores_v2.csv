@@ -1,0 +1,103 @@
+question,ground_truth,answer,contexts,route,faithfulness,answer_relevancy,context_recall
+What are some top thriller movies?,"Top thriller movies include The Silence of the Lambs, Se7en, Parasite, Gone Girl, and The Dark Knight.","# 🎬 Top Thriller Movies You Need to Watch!
+
+Great news — I've got some fantastic picks for you! Here are the top-rated thrillers, sourced from **TMDB (Thriller genre)**:
+
+| # | Title | Year | Rating |
+|---|-------|------|--------|
+| 1 | **The Dark Knight** | 2008 | ⭐ 8.5/10 |
+| 2 | **Parasite** | 2019 | ⭐ 8.5/10 |
+| 3 | **Pulp Fiction** | 1994 | ⭐ 8.5/10 |
+| 4 | **Fight Club** | 1999 | ⭐ 8.4/10 |
+| 5 | **Psycho** | 1960 | ⭐ 8.4/10 |
+| 6 | **Se7en** | 1995 | ⭐ 8.4/10 |
+| 7 | **Whiplash** | 2014 | ⭐ 8.4/10 |
+| 8 | **High and Low** | 1963 | ⭐ 8.4/10 |
+| 9 | **The Silence of the Lambs** | 1991 | ⭐ 8.3/10 |
+| 10 | **Rear Window** | 1954 | ⭐ 8.3/10 |
+
+### 🔥 My Top Picks to Start With:
+- **Parasite** — A modern masterpiece with jaw-dropping twists
+- **Se7en** — Dark, gripping, and unforgettable ending
+- **The Silence of the Lambs** — Hannibal Lecter is iconic for a reason!
+
+This list spans decades, so whether you love classics or modern thrillers, there's something here for everyone. Want recommendations based on a specific mood or sub-genre (psychological, crime, etc.)? 😊","['Data from TMDB (Thriller genre):\n\n1. The Dark Knight (2008) — ⭐ 8.5/10\n   Batman raises the stakes in his war on crime. With the help of Lt. Jim Gordon and District Attorney Harvey Dent, Batman sets out to dismantle the rema\n2. Parasite (2019) — ⭐ 8.5/10\n   All unemployed, Ki-taek\'s family takes peculiar interest in the wealthy and glamorous Parks for their livelihood until they get entangled in an unexpe\n3. Pulp Fiction (1994) — ⭐ 8.5/10\n   A burger-loving hit man, his philosophical partner, a drug-addled gangster\'s moll and a washed-up boxer converge in this sprawling, comedic crime cape\n4. Fight Club (1999) — ⭐ 8.4/10\n   A ticking-time-bomb insomniac and a slippery soap salesman channel primal male aggression into a shocking new form of therapy. Their concept catches o\n5. Psycho (1960) — ⭐ 8.4/10\n   When larcenous real estate clerk Marion Crane goes on the lam with a wad of cash and hopes of starting a new life, she ends up at the notorious Bates \n6. Se7en (1995) — ⭐ 8.4/10\n   Two homicide detectives are on a desperate hunt for a serial killer whose crimes are based on the ""seven deadly sins"" in this dark and haunting film t\n7. Whiplash (2014) — ⭐ 8.4/10\n   Under the direction of a ruthless instructor, a talented young drummer begins to pursue perfection at any cost, even his humanity.\n8. High and Low (1963) — ⭐ 8.4/10\n   A Yokohama shoe executive faces a wrenching choice when kidnappers mistakenly seize his chauffeur’s son but demand the ransom anyway.\n9. The Silence of the Lambs (1991) — ⭐ 8.3/10\n   Clarice Starling is a top student at the FBI\'s training academy.  Jack Crawford wants Clarice to interview Dr. Hannibal Lecter, a brilliant psychiatri\n10. Rear Window (1954) — ⭐ 8.3/10\n   A wheelchair-bound photographer spies on his neighbors from his apartment window and becomes convinced one of them has committed murder.']",tmdb,0.6666666666666666,0.8497087550158767,0.8
+Is Inception a good movie?,"Inception is a highly rated Christopher Nolan film known for its complex narrative about dream manipulation, with an IMDb score above 8.5.","## Inception (2010) — Absolutely Worth the Watch! 🎬
+
+Short answer: **Yes, Inception is widely considered a masterpiece!**
+
+Based on sources from **Tavily Web Search** ([Wikipedia](https://en.wikipedia.org/wiki/Inception), [Four Kents](https://www.fourkents.com/blog/inception-review), [Keith & the Movies](https://keithandthemovies.com/2013/04/16/inception-5-stars)), here's why it stands out:
+
+- 🏆 **Critically acclaimed** — *Empire* ranked it the **10th greatest film ever made**, and *Rolling Stone* called it the **2nd best sci-fi film of the 21st century**
+- 🔁 **Infinitely rewatchable** — *Total Film* named it the **most rewatchable movie of all time**, with new details to discover on every viewing
+- 🧠 **Layered storytelling** — Christopher Nolan masterfully blends sci-fi, action, thriller, and drama in a way that works even for non-sci-fi fans
+- ⭐ **Perfect scores** — Multiple reviewers gave it **5/5**, calling it ""a near-perfect film"" and ""an absolute landmark""
+- 🎭 **Leonardo DiCaprio** delivers an emotionally compelling performance that anchors the mind-bending narrative
+
+> *""It is a master class when it comes to writing, direction, and science fiction.""* — YouTube Reviewer
+
+The film does demand your full attention — it's complex — but that's precisely what makes it so rewarding. If you haven't seen it yet, it's currently available on **Amazon Prime**. 
+
+**Bottom line:** Whether you're a casual moviegoer or a hardcore cinephile, Inception is an experience you won't forget. 🌀","['[Web Summary]\nInception is widely regarded as a highly successful and innovative film, praised for its complex narrative and special effects, and it has received generally favorable reviews from critics and audiences alike.\n\n[Source 1: Inception - Wikipedia]\nURL: https://en.wikipedia.org/wiki/Inception\nIn March 2011, the film was voted by BBC Radio 1 and BBC Radio 1Xtra listeners as their ninth-favorite film of all time. Producer Roger Corman cited Inception as an example of ""great imagination and originality"". In 2012, Inception was ranked the 35th-best-edited film of all time by the Motion Picture Editors Guild. In the same year, Total Film named it the most rewatchable movie of all time. In 2014, Empire ranked Inception the tenth-greatest film ever made on their list of ""The 301 Greatest Movies Of All Time"" as voted by the magazine\'s readers, while Rolling Stone magazine named it the second-best science fiction film since the turn of the century. Inception was ranked 84th on Hollywood\'s 100 Favorite Films, a list compiled by The Hollywood Reporter in 2014, surveying ""Studio chiefs, [.\n\n[Source 2: Inception | Review — FOUR KENTS]\nURL: https://www.fourkents.com/blog/inception-review\n## Inception | Review\n\nKent Tong\n\nMovies, Movie Reviews\n\nI must be dreaming… because I think I’ve just seen the best film of the year… and we’re only half-way through the year! I must be dreaming… because ‘Inception’ was way too good. I must be dreaming… because I loved ‘Inception’ even though I probably only understood about 90% of the film, if that! However, I’m not dreaming, and I’m glad I’m not dreaming. ‘Inception’ is an amazing, imaginative, innovative, clever, exhilarating, and (there are way too many positive adjectives to describe the film) badass film. I think Christopher Nolan has finally found, no, created, his magnum opus – an amazing feat, considering how early Nolan really is in his directorial career. [...] ‘Inception’ is a near-perfect film, and requires multiple viewings \n\n[Source 3: REVIEW: “Inception” | Keith & the Movies]\nURL: https://keithandthemovies.com/2013/04/16/inception-5-stars\nThe really great thing about Inception is the layers – both literally and figuratively – contained within it. Like The Prestige, Inception is a film you can watch multiple times and still find something new to surprise you each time.\n\nGreat review, man.\n\nKeith Garlington\'s avatar\n\nThanks man I really appreciate it. Glad to see so many people share my love for the film. If I were to list my top 10 of all-time I think it would be there. And you nailed it about the layers. Thanks again for the comments.\n\njmshistorycorner\'s avatar\n\nInception is now definitely among my all-time favourite movies – and Nolan among my all-time favourite directors!\n\nKeith Garlington\'s avatar\n\nYES!!! Great to hear. It’s phenomenal. It blows my mind every time. And the emotional kick at the end….sooo good! [...] 47\n\n\n\n[Source 4: Inception (2010) Movie Review — Henry\'s Movie Guide]\nURL: http://www.henrysmovieguide.com/blog/2019/3/23/inception-2010-movie-review\nare decent and decent only, which is fine because this kind of movie doesn’t require much advanced acting, although I would say DiCaprio did an especially nice job. I think it is also important to point out how smoothly and suavely Inception blends science fiction with the other genres in this movie: action, thriller, drama. If you aren’t usually a fan of the sci-fi genre, chances are you won’t mind this film. It’s almost like it apologizes for placing itself in the science-fiction/fantasy category, and makes up for it with emotionally intense scenes and cop-movie-esque street shootouts. Despite this, Inception will still more than satisfy a sci-fi fan’s needs for the bending of time and space. I will now take the time to praise the movie’s ambiguous and very memorable ending, in which [..\n\n[Source 5: Inception (2010) - Movie Review]\nURL: https://www.youtube.com/watch?v=4aSpoALLjH0\none scene like this in your entire film you know just to disturb the audience a little bit now when I was in film School Inception was a hot topic for 6 to 8 months me and my friends we saw it multiple times we even attended the iMac screening of it when it was re-released later it is an absolute Landmark film a master class when it comes to writing Direction and science fiction it is totally deserving of a spot in the greatest science fiction films of all time along with Blade Runner Dark City The Matrix Minority Report it is is that good and if you haven\'t seen it yet it\'s been 14 years it\'s on Amazon Prime go ahead and check it out Inception gets a perfect rating of five out of five this is an absolute Masterpiece you have to see it thank you so much for watching ladies and gentlemen']",web_search,0.3333333333333333,0.8745945888132106,0.6666666666666666
+What are the best sci-fi movies?,"Top sci-fi movies include Interstellar, 2001: A Space Odyssey, The Matrix, Blade Runner 2049, and Arrival.","# 🚀 Best Sci-Fi Movies Right Now
+
+Great question! Based on **TMDB's Sci-Fi rankings**, here are the top picks you absolutely need to check out:
+
+| # | Title | Year | Rating |
+|---|-------|------|--------|
+| 1 | **Project Hail Mary** | 2026 | ⭐ 8.7 |
+| 2 | **Interstellar** | 2014 | ⭐ 8.5 |
+| 3 | **Inception** | 2010 | ⭐ 8.4 |
+| 4 | **The Empire Strikes Back** | 1980 | ⭐ 8.4 |
+| 5 | **The Matrix** | 1999 | ⭐ 8.2 |
+
+### 🌟 A Few Highlights:
+- **Project Hail Mary** is the most anticipated — an astronaut waking up alone in deep space with amnesia? Sign me up! 🛸
+- **Interstellar** remains a modern masterpiece of space exploration and emotion.
+- **The Matrix** is a timeless classic that basically *redefined* the genre.
+- Bonus: **Back to the Future (1985)** and **The Wild Robot (2024)** round out the list with some lighter, heartwarming sci-fi vibes! ⚡
+
+> 📡 *Source: TMDB (Sci-Fi genre)*
+
+Want recommendations based on a specific mood — like mind-bending thrillers, space epics, or something more family-friendly? I can narrow it down! 🎬","[""Data from TMDB (Sci-Fi genre):\n\n1. Project Hail Mary (2026) — ⭐ 8.7/10\n   Science teacher Ryland Grace wakes up on a spaceship light years from home with no recollection of who he is or how he got there. As his memory return\n2. Interstellar (2014) — ⭐ 8.5/10\n   The adventures of a group of explorers who make use of a newly discovered wormhole to surpass the limitations on human space travel and conquer the va\n3. Spider-Man: Into the Spider-Verse (2018) — ⭐ 8.4/10\n   Struggling to find his place in the world while juggling school and family, Brooklyn teenager Miles Morales is unexpectedly bitten by a radioactive sp\n4. The Empire Strikes Back (1980) — ⭐ 8.4/10\n   The epic saga continues as Luke Skywalker, in hopes of defeating the evil Galactic Empire, learns the ways of the Jedi from aging master Yoda. But Dar\n5. Inception (2010) — ⭐ 8.4/10\n   Cobb, a skilled thief who commits corporate espionage by infiltrating the subconscious of his targets is offered a chance to regain his old life as pa\n6. Spider-Man: Across the Spider-Verse (2023) — ⭐ 8.3/10\n   After reuniting with Gwen Stacy, Brooklyn’s full-time, friendly neighborhood Spider-Man is catapulted across the Multiverse, where he encounters the S\n7. Back to the Future (1985) — ⭐ 8.3/10\n   Eighties teenager Marty McFly is accidentally sent back in time to 1955, inadvertently disrupting his parents' first meeting and attracting his mother\n8. The Wild Robot (2024) — ⭐ 8.3/10\n   After a shipwreck, an intelligent robot called Roz is stranded on an uninhabited island. To survive the harsh environment, Roz bonds with the island's\n9. Neon Genesis Evangelion: The End of Evangelion (1997) — ⭐ 8.3/10\n   SEELE orders an all-out attack on NERV, aiming to destroy the Evas before Gendo can advance his own plans for the Human Instrumentality Project. Shinj\n10. The Matrix (1999) — ⭐ 8.2/10\n   Set in the 22nd century, The Matrix tells the story of a computer hacker who joins a group of underground insurgents fighting the vast and powerful co""]",tmdb,0.0,0.8707007105636443,0.4
+What is a good horror movie to watch?,"Good horror movies include Hereditary, The Conjuring, Get Out, A Quiet Place, and Midsommar.","# 🎬 Great Horror Movies to Watch!
+
+Based on **TMDB (Horror genre)** data, here are some top-rated picks for you:
+
+| Title | Year | Rating |
+|-------|------|--------|
+| 🔪 **Psycho** | 1960 | ⭐ 8.4/10 |
+| 👁️ **The Shining** | 1980 | ⭐ 8.2/10 |
+| 👽 **Alien** | 1979 | ⭐ 8.2/10 |
+| 🧊 **The Thing** | 1982 | ⭐ 8.1/10 |
+| 👶 **Rosemary's Baby** | 1968 | ⭐ 7.8/10 |
+
+### My Top Picks Based on Mood:
+
+- 😰 **Want psychological thrills?** → Go with **The Shining** — Kubrick's masterpiece will mess with your mind in the best way possible!
+- 🚀 **Prefer sci-fi horror?** → **Alien** or **The Thing** are absolute classics — pure tension from start to finish.
+- 🔪 **Classic slasher vibes?** → **Psycho** is *the* original — Hitchcock basically invented the genre.
+- 👿 **Supernatural/occult?** → **Rosemary's Baby** is slow-burn perfection that'll leave you deeply unsettled.
+
+Any of these would make for a fantastic horror night! Do you have a **specific sub-genre** in mind (slasher, supernatural, sci-fi horror) or a **mood** you're going for? I can narrow it down further! 🍿","['Data from TMDB (Horror genre):\n\n1. Psycho (1960) — ⭐ 8.4/10\n   When larcenous real estate clerk Marion Crane goes on the lam with a wad of cash and hopes of starting a new life, she ends up at the notorious Bates \n2. Michael Jackson\'s Thriller (1983) — ⭐ 8.3/10\n   A night at the movies turns terrifying when Michael and his date are attacked by zombies. Released at the height of Thriller’s success, the short film\n3. The Shining (1980) — ⭐ 8.2/10\n   Jack Torrance accepts a caretaker job at the Overlook Hotel, where he, along with his wife Wendy and their son Danny, must live isolated from the rest\n4. Alien (1979) — ⭐ 8.2/10\n   During its return to the earth, commercial spaceship Nostromo intercepts a distress signal from a distant planet. When a three-member team of the crew\n5. The Thing (1982) — ⭐ 8.1/10\n   A research team in Antarctica is hunted by a shape-shifting alien that assumes the appearance of its victims.\n6. Lee Cronin\'s The Mummy (2026) — ⭐ 8.0/10\n   The young daughter of a journalist disappears into the desert without a trace—eight years later, the broken family is shocked when she is returned to \n7. The Cabinet of Dr. Caligari (1920) — ⭐ 7.9/10\n   Francis, a young man, recalls in his memory the horrible experiences he and his fiancée Jane recently went through. Francis and his friend Alan visit \n8. What Ever Happened to Baby Jane? (1962) — ⭐ 7.9/10\n   A former vaudeville child star viciously torments her paraplegic sister in their decaying Hollywood mansion.\n9. Obsession (2026) — ⭐ 7.9/10\n   After breaking the mysterious ""One Wish Willow"" to win his crush\'s heart, a hopeless romantic finds himself getting exactly what he asked for but soon\n10. Rosemary\'s Baby (1968) — ⭐ 7.8/10\n   A young couple, Rosemary and Guy, moves into an infamous New York apartment building, known by frightening legends and mysterious events, with the pur']",tmdb,0.0,0.9326427263219564,0.0
+What are popular crime drama series?,"Popular crime dramas include Breaking Bad, The Wire, Ozark, Mindhunter, and Narcos.","# 🎬 Popular Crime Dramas You Need to Watch!
+
+Based on **TMDB (Crime genre)** data, here are some top-rated crime titles:
+
+| Title | Year | Rating |
+|-------|------|--------|
+| The Shawshank Redemption | 1994 | ⭐ 8.7/10 |
+| The Godfather | 1972 | ⭐ 8.7/10 |
+| The Godfather Part II | 1974 | ⭐ 8.6/10 |
+| The Dark Knight | 2008 | ⭐ 8.5/10 |
+| GoodFellas | 1990 | ⭐ 8.5/10 |
+| Pulp Fiction | 1994 | ⭐ 8.5/10 |
+| Se7en | 1995 | ⭐ 8.4/10 |
+| City of God | 2002 | ⭐ 8.4/10 |
+
+### 🌟 Quick Picks by Mood:
+- **Epic mob saga?** → *The Godfather* trilogy is an absolute must!
+- **Dark & gritty thriller?** → *Se7en* or *The Dark Knight* will keep you on edge
+- **True crime feel?** → *GoodFellas* is based on a real story and it's incredible
+
+> ⚠️ **Quick note:** The TMDB results returned mostly **films** rather than TV series. If you'd like recommendations specifically for **crime drama TV shows** (like *The Wire*, *Breaking Bad*, or *Ozark*), just let me know and I'll dig into that for you! 📺","['Data from TMDB (Crime genre):\n\n1. The Shawshank Redemption (1994) — ⭐ 8.7/10\n   Imprisoned in the 1940s for the double murder of his wife and her lover, upstanding banker Andy Dufresne begins a new life at the Shawshank prison, wh\n2. The Godfather (1972) — ⭐ 8.7/10\n   Spanning the years 1945 to 1955, a chronicle of the fictional Italian-American Corleone crime family. When organized crime family patriarch, Vito Corl\n3. The Godfather Part II (1974) — ⭐ 8.6/10\n   In the continuing saga of the Corleone crime family, a young Vito Corleone grows up in Sicily and in 1910s New York. In the 1950s, Michael Corleone at\n4. The Dark Knight (2008) — ⭐ 8.5/10\n   Batman raises the stakes in his war on crime. With the help of Lt. Jim Gordon and District Attorney Harvey Dent, Batman sets out to dismantle the rema\n5. The Green Mile (1999) — ⭐ 8.5/10\n   A supernatural tale set on death row in a Southern prison, where gentle giant John Coffey possesses the mysterious power to heal people\'s ailments. Wh\n6. Pulp Fiction (1994) — ⭐ 8.5/10\n   A burger-loving hit man, his philosophical partner, a drug-addled gangster\'s moll and a washed-up boxer converge in this sprawling, comedic crime cape\n7. GoodFellas (1990) — ⭐ 8.5/10\n   The true story of Henry Hill, a half-Irish, half-Sicilian Brooklyn kid who is adopted by neighbourhood gangsters at an early age and climbs the ranks \n8. City of God (2002) — ⭐ 8.4/10\n   In the poverty-stricken favelas of Rio de Janeiro in the 1970s, two young men choose different paths. Rocket is a budding photographer who documents t\n9. Se7en (1995) — ⭐ 8.4/10\n   Two homicide detectives are on a desperate hunt for a serial killer whose crimes are based on the ""seven deadly sins"" in this dark and haunting film t\n10. Once Upon a Time in America (1984) — ⭐ 8.4/10\n   A former Prohibition-era Jewish gangster returns to the Lower East Side of Manhattan over thirty years later, where he once again must confront the gh']",tmdb,1.0,0.8875118269279749,0.0

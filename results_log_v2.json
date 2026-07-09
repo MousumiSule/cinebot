@@ -1,0 +1,56 @@
+[
+  {
+    "query": "What are the top 10 thriller movies?",
+    "intent": "tmdb",
+    "reasoning": "User is asking for a ranked list of top movies in the thriller genre.",
+    "cache_hit": false,
+    "tokens": 1259,
+    "source": "TMDB (Thriller genre)",
+    "answer": "# \ud83c\udfac Top 10 Thriller Movies\n\nGreat news \u2014 I've got you covered! Here are the top-rated thrillers according to **TMDB (Thriller genre)**:\n\n| # | Title | Year | Rating |\n|---|-------|------|--------|\n| 1 | **The Dark Knight** | 2008 | \u2b50 8.5/10 |\n| 2 | **Parasite** | 2019 | \u2b50 8.5/10 |\n| 3 | **Pulp Fiction** | 1994 | \u2b50 8.5/10 |\n| 4 | **Fight Club** | 1999 | \u2b50 8.4/10 |\n| 5 | **Psycho** | 1960 | \u2b50 8.4/10 |\n| 6 | **Se7en** | 1995 | \u2b50 8.4/10 |\n| 7 | **Whiplash** | 2014 | \u2b50 8.4/10 |\n| 8 | **High and Low** | 1963 | \u2b50 8.4/10 |\n| 9 | **The Silence of the Lambs** | 1991 | \u2b50 8.3/10 |\n| 10 | **Rear Window** | 1954 | \u2b50 8.3/10 |\n\nWhat a legendary list! \ud83d\udd25 A few highlights:\n- **Parasite** is the only non-English film \u2014 and it absolutely deserves its spot!\n- **Rear Window & Psycho** prove Hitchcock is the undisputed master of suspense \ud83c\udfa9\n- **Se7en & Silence of the Lambs** are must-watches for any crime thriller fan\n\nWant recommendations similar to any of these, or curious about a specific one? I'm happy to dive deeper! \ud83c\udf7f"
+  },
+  {
+    "query": "Tell me about the movie Inception",
+    "intent": "tmdb_search",
+    "reasoning": "The user is asking about a specific movie by name, which requires searching for details about Inception.",
+    "cache_hit": false,
+    "tokens": 620,
+    "source": "TMDB Search (no results)",
+    "answer": "# \ud83c\udfac Inception\n\nHmm, it seems the **TMDB Search** didn't return results for Inception this time \u2014 but don't worry, I've got you covered from my own knowledge!\n\n**Inception (2010)** is an absolute masterpiece directed by **Christopher Nolan**. Here's the quick rundown:\n\n- **Director:** Christopher Nolan\n- **Cast:** Leonardo DiCaprio, Joseph Gordon-Levitt, Elliot Page, Tom Hardy, Ken Watanabe, Marion Cotillard\n- **Genre:** Sci-Fi / Action / Thriller\n- **Rating:** \u2b50 8.8/10 (IMDb)\n\n### \ud83e\udde0 What's it about?\nDom Cobb (DiCaprio) is a skilled thief who specializes in stealing secrets from within people's **dreams**. He's offered a chance to have his criminal record erased in exchange for the ultimate challenge \u2014 not stealing an idea, but **planting one** (a.k.a. \"inception\") deep in someone's subconscious.\n\n### \ud83c\udf00 Why you should watch it:\n- Mind-bending, layered storytelling with **dreams within dreams**\n- Stunning practical effects and jaw-dropping visuals\n- Hans Zimmer's iconic score \ud83c\udfb5\n- One of the most debated **endings in cinema history** (that spinning top! \ud83d\ude05)\n\n### \ud83c\udfc6 Awards:\nWon **4 Academy Awards**, including Best Cinematography and Best Visual Effects.\n\n---\n\n> \u26a0\ufe0f *Note: The TMDB Search returned no results for this query, so this information is based on my training knowledge. For the most up-to-date details, I'd recommend checking [TMDB directly](https://www.themoviedb.org).*\n\nWould you like recommendations for similar mind-bending films? \ud83c\udfa5"
+  },
+  {
+    "query": "Is Squid Game Season 2 worth watching?",
+    "intent": "web_search",
+    "reasoning": "The user is asking for an opinion/review about whether Squid Game Season 2 is worth watching, which requires current reviews and opinions rather than database lookup.",
+    "cache_hit": false,
+    "tokens": 2117,
+    "source": "Tavily Web Search (https://www.reddit.com/r/television/comments/1hnbey1/heres_my_comprehensive_review_after_watching | https://www.youtube.com/watch?v=iiyNZhhaQhM | https://sandytimes.ae/articles/1867/thrilling-yet-flawed-my-honest-review-of-squid-games-season-2)",
+    "answer": "# \ud83e\udd91 Is Squid Game Season 2 Worth Watching?\n\n**Short answer: Yes, especially if you loved Season 1!**\n\nBased on multiple reviews and web search data, here's the breakdown:\n\n## \u2705 Reasons to Watch\n- **Expands the world** in exciting new ways \u2014 more backstory, outside-world exploration, and new games\n- **Still visually stunning** \u2014 production design, direction, and acting remain top-notch\n- **Not just a rehash** \u2014 Season 2 genuinely develops themes and characters in fresh directions\n- Holds a **82% on Rotten Tomatoes** (critics score)\n\n## \u26a0\ufe0f A Few Caveats\n- It **doesn't quite match the emotional gut-punch** of Season 1 \u2014 that lightning-in-a-bottle surprise factor is hard to recapture\n- Audience scores are more mixed (**63% on Popcornmeter**)\n- It functions partly as a **setup for Season 3**, so it ends on cliffhangers rather than a fully satisfying conclusion\n\n## \ud83c\udfaf The Verdict\nAs Sandy Times put it \u2014 *\"thrilling yet flawed.\"* It's an intense, gripping ride that rewards fans of the original, just don't expect it to completely blow your mind the same way Season 1 did. Think of it as chapter two of a larger story!\n\n---\n\ud83d\udce1 *Sources: Tavily Web Search via [Reddit/r/television](https://www.reddit.com/r/television/comments/1hnbey1/heres_my_comprehensive_review_after_watching), [YouTube Review](https://www.youtube.com/watch?v=iiyNZhhaQhM), and [The Sandy Times](https://sandytimes.ae/articles/1867/thrilling-yet-flawed-my-honest-review-of-squid-games-season-2)*"
+  },
+  {
+    "query": "Best sci-fi movies of all time",
+    "intent": "tmdb",
+    "reasoning": "User wants a ranked list of top sci-fi movies, which can be fetched from TMDB by genre.",
+    "cache_hit": false,
+    "tokens": 1248,
+    "source": "TMDB (Sci-Fi genre)",
+    "answer": "# \ud83c\udfac Best Sci-Fi Movies of All Time\n\nBased on **TMDB (Sci-Fi genre)** ratings, here are the top picks:\n\n| # | Title | Year | Rating |\n|---|-------|------|--------|\n| 1 | **Project Hail Mary** | 2026 | \u2b50 8.7 |\n| 2 | **Interstellar** | 2014 | \u2b50 8.5 |\n| 3 | **The Empire Strikes Back** | 1980 | \u2b50 8.4 |\n| 4 | **Inception** | 2010 | \u2b50 8.4 |\n| 5 | **Back to the Future** | 1985 | \u2b50 8.3 |\n| 6 | **The Matrix** | 1999 | \u2b50 8.2 |\n\n### \ud83c\udf1f A Few Highlights:\n- **Project Hail Mary** tops the list \u2014 an upcoming film about an amnesiac astronaut stranded light-years from Earth. Huge buzz!\n- **Interstellar** is a fan favorite for its stunning visuals and emotional depth around wormhole travel.\n- **The Matrix** and **Inception** are genre-defining mind-benders that still hold up brilliantly.\n- **The Empire Strikes Back** remains the gold standard of space opera storytelling.\n\n> \ud83d\udca1 **Fun note:** Spider-Man: Into/Across the Spider-Verse also made the list \u2014 proof that animated superhero multiverse stories count as top-tier sci-fi too!\n\nWant recommendations based on a specific **mood**, **era**, or **sub-genre** (like time travel, dystopia, or space exploration)? \ud83d\ude80"
+  },
+  {
+    "query": "What movies are trending this week?",
+    "intent": "tmdb",
+    "reasoning": "User is asking about trending movies this week, which requires fetching current trending data from TMDB.",
+    "cache_hit": false,
+    "tokens": 1120,
+    "source": "TMDB Trending",
+    "answer": "# \ud83c\udfac Trending This Week\n\nHere's what's hot right now, according to **TMDB Trending**!\n\n| # | Title | Year | Rating |\n|---|-------|------|--------|\n| 1 | **FROM** | 2022 | \u2b50 8.5/10 |\n| 2 | **House of the Dragon** | 2022 | \u2b50 8.3/10 |\n| 3 | **The Bear** | 2022 | \u2b50 8.1/10 |\n| 4 | **Agent Kim Reactivated** | 2026 | \u2b50 8.0/10 |\n| 5 | **Obsession** | 2026 | \u2b50 7.9/10 |\n\n### \ud83d\udd25 Top Picks to Watch\n\n- **FROM** is the highest-rated right now \u2014 a mysterious town that traps everyone who enters. Super gripping if you love mystery/horror!\n- **House of the Dragon** continues to dominate \u2014 dragons, politics, and Targaryen drama at its finest. \ud83d\udc09\n- **The Bear** remains a fan favorite \u2014 intense, emotional, and absolutely binge-worthy.\n\n### \ud83c\udd95 New & Upcoming\nKeep an eye on **Toy Story 5**, **The Sheep Detectives**, and **Agent Kim Reactivated** \u2014 all 2026 titles already generating serious buzz!\n\nWant details or recommendations based on any of these? Just ask! \ud83d\ude0a"
+  },
+  {
+    "query": "What are the top 10 thriller movies?",
+    "intent": "tmdb",
+    "reasoning": "User is requesting a ranked list of top thriller movies, which maps to a genre-based ranking query.",
+    "cache_hit": false,
+    "tokens": 1276,
+    "source": "TMDB (Thriller genre)",
+    "answer": "# \ud83c\udfac Top 10 Thriller Movies\n\nHere are the highest-rated thrillers according to **TMDB (Thriller genre)**:\n\n| # | Title | Year | Rating |\n|---|-------|------|--------|\n| 1 | **The Dark Knight** | 2008 | \u2b50 8.5/10 |\n| 2 | **Parasite** | 2019 | \u2b50 8.5/10 |\n| 3 | **Pulp Fiction** | 1994 | \u2b50 8.5/10 |\n| 4 | **Fight Club** | 1999 | \u2b50 8.4/10 |\n| 5 | **Psycho** | 1960 | \u2b50 8.4/10 |\n| 6 | **Se7en** | 1995 | \u2b50 8.4/10 |\n| 7 | **Whiplash** | 2014 | \u2b50 8.4/10 |\n| 8 | **High and Low** | 1963 | \u2b50 8.4/10 |\n| 9 | **The Silence of the Lambs** | 1991 | \u2b50 8.3/10 |\n| 10 | **Rear Window** | 1954 | \u2b50 8.3/10 |\n\nWhat a legendary lineup! \ud83d\ude4c A few highlights:\n- \ud83e\udd87 **The Dark Knight** is a masterclass in superhero thrillers\n- \ud83c\uddf0\ud83c\uddf7 **Parasite** made history as the first non-English film to win Best Picture at the Oscars\n- \ud83d\udd2a **Psycho** and **Rear Window** prove Hitchcock was truly the master of suspense\n\nWhether you love psychological twists, crime mysteries, or edge-of-your-seat tension \u2014 this list has something for everyone. Want recommendations based on a specific mood or sub-genre? \ud83c\udfa5"
+  }
+]
